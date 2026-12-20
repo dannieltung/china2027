@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>China · out–nov 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Source+Sans+3:wght@400;600&family=Noto+Serif+SC:wght@700&display=swap" rel="stylesheet">
+<style>
+/* IDEIA: bilhete de trem chinês. A rota é um circuito ferroviário; cada etapa é uma estação com o nome em chinês em destaque,
+   e entre as estações corre uma faixa de bilhete com o modo e o tempo de viagem. Azul-cobalto de porcelana dominante, vermelho de carimbo no acento. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1319);--ink:light-dark(#17202b,#eef1f5);--mut:light-dark(#566273,#a9b3c0);--blue:light-dark(#1f3f8f,#9db8ff);--seal:light-dark(#b92c18,#ff8f78);--card:light-dark(#f1f4f9,#19202a);--line:light-dark(#dbe1ea,#2c3644);--band:light-dark(#182c66,#131f3d);--disp:"Bricolage Grotesque",system-ui,sans-serif;--body:"Source Sans 3",system-ui,sans-serif;--zh:"Noto Serif SC","Songti SC","SimSun",serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--body);overflow-x:clip}
+h1,h2,h3{font-family:var(--disp);font-weight:700;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,4vw,42px)}h3{font-size:26px}
+a{color:var(--blue)}a:focus-visible{outline:2px solid var(--seal);outline-offset:2px}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+.note{font-size:14.5px;color:var(--mut)}.scroll{overflow-x:auto}
+.zh{font-family:var(--zh);font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>function dropPic(i){var f=i.closest('figure'),p=f&&f.parentNode;if(f)f.remove();if(p&&p.classList.contains('gal')&&!p.querySelector('figure'))p.remove()}</script>
+<style>
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 18px;max-width:900px}
+.gal figure,.one figure{margin:0}
+.gal figure:first-child{grid-column:1/-1}
+.gal img,.one img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px;display:block;background:var(--card)}
+.gal figure:first-child img{aspect-ratio:16/9}
+figcaption{font-size:13px;color:var(--mut);margin-top:5px}
+figcaption a{color:inherit}
+@media(max-width:560px){.gal{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--band);color:#fff;position:relative;overflow:hidden;padding-top:clamp(120px,22vw,300px)}
+.top .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.top::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,25,60,.15) 0%,rgba(15,25,60,.55) 45%,rgba(15,25,60,.92) 100%)}
+.top .wrap,.top .cred{position:relative;z-index:1}
+.top .cred{display:block;max-width:1180px;margin:14px auto 0;font-size:12px;color:#cfd8ee}
+.top .cred a{color:inherit}
+.top .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.top .eyebrow{display:inline-block;font:600 13px/1 var(--body);letter-spacing:.04em;border:1.5px solid #ffb3a3;color:#ffd2c8;border-radius:999px;padding:6px 11px;margin-bottom:18px}
+.top h1{font-size:clamp(36px,6vw,66px);max-width:15ch}
+.top p{margin:.7em 0 0;font-size:19px;max-width:58ch;color:#dfe6f6}
+.top .han{font-size:clamp(84px,15vw,190px);line-height:.9;color:#ffffff;opacity:.16;text-align:right;white-space:nowrap}
+.facts{border-bottom:1px solid var(--line)}
+.facts .wrap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px}
+.facts b{display:block;font:700 23px/1.15 var(--disp);color:var(--blue);font-variant-numeric:tabular-nums}
+.facts span{font-size:14.5px;color:var(--mut)}
+nav.toc{border-bottom:1px solid var(--line);background:var(--bg);z-index:5;padding:0 max(5vw,16px)}
+nav.toc .wrap{display:flex;gap:4px;padding:8px 0;margin-left:auto;margin-right:auto}
+nav.toc a:first-child{margin-left:-12px}
+nav.toc a{flex:none;padding:10px 12px;border-radius:999px;text-decoration:none;color:var(--ink);font-size:15px;font-weight:600;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
+nav.toc a:hover{background:var(--card)}
+@media(min-width:900px){nav.toc{position:sticky;top:0}}
+@media(max-width:900px){.facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.top .wrap{grid-template-columns:minmax(0,1fr)}.top .han{display:none}}
+</style>
+<header class="top band">
+  <img class="bg" src="https://commons.wikimedia.org/wiki/Special:FilePath/1_zhangjiajie_huangshizhai_wulingyuan_panorama_2012.jpg?width=1920" alt="" onerror="this.remove()">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Proposta · nada reservado</span>
+      <h1>China em 28 noites, quase toda de trem</h1>
+      <p>De 15 de outubro a 12 de novembro de 2027. Um circuito que sai de Pequim, desce pelo oeste até o sul e volta por Xangai, com tempo para cada lugar: de três a cinco noites por base.</p>
+    </div>
+    <div class="han zh" aria-hidden="true">中国</div>
+  </div>
+  <span class="cred">Wulingyuan, Zhangjiajie · <a href="https://commons.wikimedia.org/wiki/File:1_zhangjiajie_huangshizhai_wulingyuan_panorama_2012.jpg">foto no Wikimedia Commons</a></span>
+</header>
+<section class="facts band" aria-label="Resumo">
+  <div class="wrap">
+    <div><b>28 noites · 8 bases</b><span>9 hotéis e 8 deslocamentos</span></div>
+    <div><b>7 trens + 1 voo</b><span>o último trecho, até Pequim, é de trem</span></div>
+    <div><b>15/10 → 12/11</b><span>depois da Semana Dourada, sem feriado chinês no caminho</span></div>
+    <div><b>Royal Air Maroc</b><span>executiva, via Casablanca, entrada e saída por Pequim</span></div>
+    <div><b>~10 a 26 °C</b><span>outono seco: fresco no norte, ameno no sul</span></div>
+  </div>
+</section>
+<nav class="toc" aria-label="Seções"><div class="wrap scroll">
+  <a href="#rota">Rota</a><a href="#voos">Voos</a><a href="#pequim">Pequim</a><a href="#xian">Xi'an</a><a href="#chengdu">Chengdu</a><a href="#chongqing">Chongqing</a><a href="#zhangjiajie">Zhangjiajie</a><a href="#yangshuo">Yangshuo</a><a href="#shenzhen">Shenzhen</a><a href="#xangai">Xangai</a><a href="#volta">Volta</a><a href="#pendencias">Antes de fechar</a>
+</div></nav>
+
+<style>
+.rota .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:start}
+.map{width:100%;max-width:520px;height:auto;display:block;margin:0 auto;background:var(--card);border-radius:14px}
+.map .rail{fill:none;stroke:var(--blue);stroke-width:3;stroke-linejoin:round}
+.map .air{fill:none;stroke:var(--seal);stroke-width:2.5;stroke-dasharray:7 6}
+.map circle{fill:var(--bg);stroke:var(--blue);stroke-width:3}
+.map .n{font:700 13px var(--disp);fill:var(--blue);text-anchor:middle}
+.map .l{font:600 15px var(--body);fill:var(--ink)}
+.map .z{font:700 13px var(--zh);fill:var(--mut)}
+.key{display:flex;flex-wrap:wrap;gap:18px;font-size:14.5px;color:var(--mut);margin:12px 0 0;justify-content:center}
+.key i{display:inline-block;width:28px;height:0;border-top:3px solid var(--blue);vertical-align:middle;margin-right:6px}
+.key i.a{border-top:2.5px dashed var(--seal)}
+.legs{width:100%;border-collapse:collapse;font-size:15.5px;margin-top:18px}
+.legs th,.legs td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.legs thead th{font-size:13.5px;color:var(--mut);font-weight:600}
+.legs td:first-child,.legs td:last-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+.pill{display:inline-block;white-space:nowrap;font:600 12.5px/1 var(--body);border-radius:999px;padding:4px 9px;color:var(--bg);background:var(--blue)}
+.pill.a{background:var(--seal)}
+@media(max-width:860px){.rota .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="rota band" id="rota">
+  <div class="wrap">
+    <div>
+      <svg class="map" viewBox="0 0 560 600" role="img" aria-label="Esquema da rota: Pequim, Xi'an, Chengdu, Chongqing, Zhangjiajie, Yangshuo, Shenzhen, Xangai e de volta a Pequim">
+        <polyline class="rail" points="375,75 214,217 108,309 162,336 247,348 247,457 325,514"/>
+        <polyline class="air" points="325,514 485,294"/>
+        <polyline class="rail" points="485,294 375,75"/>
+        <g><circle cx="375" cy="75" r="13"/><text class="n" x="375" y="80">1</text><text class="l" x="396" y="72">Pequim</text><text class="z" x="396" y="90">北京</text></g>
+        <g><circle cx="214" cy="217" r="13"/><text class="n" x="214" y="222">2</text><text class="l" x="150" y="200">Xi'an</text><text class="z" x="150" y="218">西安</text></g>
+        <g><circle cx="108" cy="309" r="13"/><text class="n" x="108" y="314">3</text><text class="l" x="30" y="290">Chengdu</text><text class="z" x="30" y="308">成都</text></g>
+        <g><circle cx="162" cy="336" r="13"/><text class="n" x="162" y="341">4</text><text class="l" x="110" y="372">Chongqing</text><text class="z" x="110" y="390">重庆</text></g>
+        <g><circle cx="247" cy="348" r="13"/><text class="n" x="247" y="353">5</text><text class="l" x="268" y="340">Zhangjiajie</text><text class="z" x="268" y="358">张家界</text></g>
+        <g><circle cx="247" cy="457" r="13"/><text class="n" x="247" y="462">6</text><text class="l" x="160" y="455">Yangshuo</text><text class="z" x="190" y="473">阳朔</text></g>
+        <g><circle cx="325" cy="514" r="13"/><text class="n" x="325" y="519">7</text><text class="l" x="346" y="528">Shenzhen</text><text class="z" x="346" y="546">深圳</text></g>
+        <g><circle cx="485" cy="294" r="13"/><text class="n" x="485" y="299">8</text><text class="l" x="505" y="291">Xangai</text><text class="z" x="505" y="309">上海</text></g>
+      </svg>
+      <p class="key"><span><i></i>trem</span><span><i class="a"></i>voo</span><span>posições aproximadas, sem escala</span></p>
+    </div>
+    <div>
+      <h2>A rota, trecho a trecho</h2>
+      <p class="note" style="margin:.7em 0 0">Tempos aproximados. O único medido em fonte atual é Chongqing–Zhangjiajie; os demais precisam ser conferidos na compra.</p>
+      <div class="scroll">
+      <table class="legs">
+        <thead><tr><th>Data</th><th>Trecho</th><th>Como</th><th>Tempo</th></tr></thead>
+        <tbody>
+          <tr><td>ter 19/10</td><td>Pequim → Xi'an</td><td><span class="pill">trem-bala</span></td><td>~4h30</td></tr>
+          <tr><td>sex 22/10</td><td>Xi'an → Chengdu</td><td><span class="pill">trem-bala</span></td><td>~3h30</td></tr>
+          <tr><td>qua 27/10</td><td>Chengdu → Chongqing</td><td><span class="pill">trem-bala</span></td><td>~1h30</td></tr>
+          <tr><td>sáb 30/10</td><td>Chongqing → Zhangjiajie</td><td><span class="pill">trem-bala</span></td><td>2h a 2h50</td></tr>
+          <tr><td>qua 3/11</td><td>Zhangjiajie → Guilin, depois Yangshuo</td><td><span class="pill">trem</span></td><td>~7h + 1h30</td></tr>
+          <tr><td>sáb 6/11</td><td>Yangshuo → Shenzhen</td><td><span class="pill">trem-bala</span></td><td>~3h</td></tr>
+          <tr><td>seg 8/11</td><td>Shenzhen → Xangai</td><td><span class="pill a">voo</span></td><td>~2h30</td></tr>
+          <tr><td>qui 11/11</td><td>Xangai → Pequim</td><td><span class="pill">trem-bala</span></td><td>~4h30</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.voos{background:var(--card)}
+.fl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
+.fl article{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.fl h3{font-size:21px}
+.fl ol{list-style:none;margin:12px 0 0;padding:0}
+.fl li{display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.fl li:last-child{border-bottom:0}
+.fl time{font-weight:600;color:var(--blue);font-variant-numeric:tabular-nums}
+.warn{margin-top:14px;border-left:4px solid var(--seal);padding:8px 0 8px 14px;font-size:15.5px}
+.warn b{color:var(--seal)}
+@media(max-width:820px){.fl{grid-template-columns:minmax(0,1fr)}.fl li{grid-template-columns:96px minmax(0,1fr)}}
+</style>
+<section class="voos band" id="voos">
+  <div class="wrap">
+    <h2>Voos</h2>
+    <p class="note" style="margin:.7em 0 0">Royal Air Maroc, classe executiva, Boeing 787 nos quatro trechos. Passagem escolhida; compra ainda não confirmada.</p>
+    <div class="fl">
+      <article>
+        <h3>Ida · quinta 14/10</h3>
+        <ol>
+          <li><time>qui 00:30</time><span>AT 214 sai de Guarulhos</span></li>
+          <li><time>qui 12:25</time><span>Chega a Casablanca · conexão de 2h40</span></li>
+          <li><time>qui 15:05</time><span>AT 230 sai de Casablanca</span></li>
+          <li><time>sex 11:25</time><span>Chega a Pequim Daxing (PKX)</span></li>
+        </ol>
+        <p class="warn"><b>Atenção à data.</b> O voo sai nos primeiros minutos de quinta: o embarque é na noite de quarta 13/10.</p>
+      </article>
+      <article>
+        <h3>Volta · sexta 12/11</h3>
+        <ol>
+          <li><time>sex 13:55</time><span>AT 231 sai de Pequim Daxing</span></li>
+          <li><time>sex 19:10</time><span>Chega a Casablanca · conexão de 20h25</span></li>
+          <li><time>sáb 15:35</time><span>AT 215 sai de Casablanca</span></li>
+          <li><time>sáb 22:25</time><span>Chega a Guarulhos</span></li>
+        </ol>
+        <p class="warn"><b>Uma noite em Casablanca.</b> A conexão longa vira hotel e manhã livre na cidade.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.stop{display:grid;grid-template-columns:210px minmax(0,1fr);gap:clamp(16px,3vw,44px);padding:clamp(28px,4vw,52px) 0 clamp(18px,2.5vw,30px)}
+.st-id .ord{font:700 15px/1 var(--disp);color:var(--seal);letter-spacing:.06em}
+.st-id .han{font-size:clamp(58px,7vw,84px);line-height:1;color:var(--blue);margin:8px 0 6px}
+.st-id .py{font-size:15px;color:var(--mut)}
+.st-id .when{margin-top:14px;font:600 16px/1.35 var(--body)}
+.st-id .nts{display:inline-block;margin-top:8px;font:600 13px/1 var(--body);color:var(--seal);border:1.5px solid currentColor;border-radius:999px;padding:5px 10px}
+.st-b h3{margin-bottom:.35em}
+.lead{margin:0 0 14px;color:var(--mut);max-width:68ch}
+.tl{list-style:none;margin:0 0 16px;padding:0;max-width:76ch}
+.tl li{display:grid;grid-template-columns:82px minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px dashed var(--line)}
+.tl time{font-weight:600;color:var(--blue);white-space:nowrap;font-variant-numeric:tabular-nums}
+.boxes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:10px;max-width:76ch}
+.box{background:var(--card);border-radius:12px;padding:12px 14px;font-size:15.5px}
+.box>b{display:block;font-size:13.5px;color:var(--seal);margin-bottom:3px}
+.names{list-style:none;margin:0;padding:0}
+.names li{display:flex;gap:10px;align-items:baseline;padding:2px 0}
+.names .zh{font-size:17px;color:var(--ink);flex:none}
+.names span:last-child{color:var(--mut);font-size:14.5px}
+.pics{margin:12px 0 0;font-size:14.5px;color:var(--mut);max-width:76ch}
+.leg{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;border:1.5px dashed var(--line);border-radius:12px;padding:11px 16px;font-size:15.5px;background:var(--bg)}
+.leg b{font-weight:600}.leg .t{margin-left:auto;font-variant-numeric:tabular-nums;color:var(--mut)}
+.stops .wrap>article+.leg{margin-top:0}
+@media(max-width:760px){.stop{grid-template-columns:minmax(0,1fr)}.st-id{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:16px;align-items:end}.st-id .ord{grid-column:1/-1}.st-id .han{margin:6px 0 0}.st-id .when{margin-top:0}.tl li{grid-template-columns:70px minmax(0,1fr)}.leg .t{margin-left:0}}
+</style>
+<section class="stops band" id="etapas">
+  <div class="wrap">
+    <h2>Etapa por etapa</h2>
+    <p class="note" style="margin:.7em 0 0;max-width:76ch">A programação por dia é uma sugestão de encaixe, sem horários. Muralha, Guerreiros de Terracota, pandas, Leshan, os pontos mais disputados de Chongqing e os mirantes de Zhangjiajie caem em dia útil de propósito: no fim de semana lotam, mesmo fora de feriado.</p>
+
+    <article class="stop" id="pequim">
+      <div class="st-id"><div class="ord">ESTAÇÃO 1</div><div class="han zh">北京</div><div><div class="py">Běijīng</div><div class="when">sex 15 – ter 19/10</div><span class="nts">4 noites</span></div></div>
+      <div class="st-b">
+        <h3>Pequim</h3>
+        <p class="lead">A capital imperial ainda com as cores do outono. Os primeiros dois dias absorvem o fuso de 11 horas; os dois grandes passeios ficam para segunda e terça.</p>
+        <div class="gal">
+          <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Mutianyu_section_of_the_Great_Wall_of_China.jpg?width=1280" alt="Muralha em Mutianyu" loading="lazy" onerror="dropPic(this)"><figcaption>Muralha em Mutianyu · <a href="https://commons.wikimedia.org/wiki/File:The_Mutianyu_section_of_the_Great_Wall_of_China.jpg">foto: Lloyd Tudor</a></figcaption></figure>
+          <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hall_of_Supreme_Harmony,_Forbidden_City,_from_southeast.jpg?width=960" alt="Cidade Proibida, Salão da Suprema Harmonia" loading="lazy" onerror="dropPic(this)"><figcaption>Cidade Proibida, Salão da Suprema Harmonia · <a href="https://commons.wikimedia.org/wiki/File:Hall_of_Supreme_Harmony,_Forbidden_City,_from_southeast.jpg">foto: Daniel Case</a></figcaption></figure>
+          <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Temple_of_Heaven_-_Hall_of_Prayer_for_Good_Harvests.jpg?width=960" alt="Templo do Céu" loading="lazy" onerror="dropPic(this)"><figcaption>Templo do Céu · <a href="https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_-_Hall_of_Prayer_for_Good_Harvests.jpg">foto no Wikimedia Commons</a></figcaption></figure>
+        </div>
+        <ul class="tl">
+          <li><time>sex 15</time><span>Chegada a Daxing às 11h25. Tarde leve pelos hutongs, as vielas da cidade antiga.</span></li>
+          <li><time>sáb 16</time><span>Templo do Céu de manhã, quando os moradores ocupam o parque. Tarde livre.</span></li>
+          <li><time>dom 17</time><span>Palácio de Verão: jardins imperiais e lago, em ritmo de passeio.</span></li>
+          <li><time>seg 18</time><span>Muralha em Mutianyu, com subida de teleférico. É o trecho restaurado com menos gente.</span></li>
+          <li><time>ter 19</time><span>Cidade Proibida de manhã (fecha às segundas). À tarde, trem-bala para Xi'an.</span></li>
+        </ul>
+        <div class="boxes">
+          <div class="box"><b>Nomes em chinês</b><ul class="names"><li><span class="zh">慕田峪长城</span><span>Muralha em Mutianyu</span></li><li><span class="zh">故宫</span><span>Cidade Proibida</span></li><li><span class="zh">天坛</span><span>Templo do Céu</span></li><li><span class="zh">颐和园</span><span>Palácio de Verão</span></li></ul></div>
+          <div class="box"><b>Reservar antes</b>A Cidade Proibida vende ingresso com hora marcada, em nome do passaporte, e esgota. Conferir a antecedência na compra.</div>
+        </div>
+        <p class="pics">Mais fotos: <a href="https://commons.wikimedia.org/wiki/Category:Great_Wall_of_China_at_Mutianyu">Muralha em Mutianyu</a> · <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=Forbidden+City">Cidade Proibida</a> · <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=Temple+of+Heaven">Templo do Céu</a></p>
+      </div>
+    </article>
+    <div class="leg"><span class="pill">trem-bala</span><b>Pequim → Xi'an</b><span>terça 19/10</span><span class="t">~4h30</span></div>
+
+    <article class="stop" id="xian">
+      <div class="st-id"><div class="ord">ESTAÇÃO 2</div><div class="han zh">西安</div><div><div class="py">Xī'ān</div><div class="when">ter 19 – sex 22/10</div><span class="nts">3 noites</span></div></div>
+      <div class="st-b">
+        <h3>Xi'an</h3>
+        <p class="lead">Capital por mais de mil anos e ponto de partida da Rota da Seda. Dois dias inteiros: um para os Guerreiros, outro para a cidade murada. Esforço físico baixo.</p>
+        <div class="gal">
+          <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Terracotta_Army,_View_of_Pit_1.jpg?width=1280" alt="Guerreiros de Terracota, fosso 1" loading="lazy" onerror="dropPic(this)"><figcaption>Guerreiros de Terracota, fosso 1 · <a href="https://commons.wikimedia.org/wiki/File:Terracotta_Army,_View_of_Pit_1.jpg">foto no Wikimedia Commons</a></figcaption></figure>
+          <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Xi%27an_-_City_wall_-_014.jpg?width=960" alt="Muralha de Xi'an" loading="lazy" onerror="dropPic(this)"><figcaption>Muralha de Xi'an · <a href="https://commons.wikimedia.org/wiki/File:Xi%27an_-_City_wall_-_014.jpg">foto: Maros Mraz</a></figcaption></figure>
+          <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bell_Tower_of_Xi%27an1.jpg?width=960" alt="Torre do Sino à noite" loading="lazy" onerror="dropPic(this)"><figcaption>Torre do Sino à noite · <a href="https://commons.wikimedia.org/wiki/File:Bell_Tower_of_Xi%27an1.jpg">foto: Virgil Guo</a></figcaption></figure>
+        </div>
+        <ul class="tl">
+          <li><time>ter 19</time><span>Chegada à noite.</span></li>
+          <li><time>qua 20</time><span>Guerreiros de Terracota, a cerca de 1 hora da cidade. Fim de tarde e jantar no Bairro Muçulmano.</span></li>
+          <li><time>qui 21</time><span>Volta pela muralha, a pé ou de bicicleta (plana, ~14 km). Torres do Sino e do Tambor iluminadas à noite.</span></li>
+          <li><time>sex 22</time><span>Manhã livre. Trem-bala para Chengdu.</span></li>
+        </ul>
+        <div class="boxes">
+          <div class="box"><b>Nomes em chinês</b><ul class="names"><li><span class="zh">兵马俑</span><span>Guerreiros de Terracota</span></li><li><span class="zh">西安城墙</span><span>Muralha da cidade</span></li><li><span class="zh">回民街</span><span>Bairro Muçulmano</span></li><li><span class="zh">钟楼</span><span>Torre do Sino</span></li></ul></div>
+          <div class="box"><b>Para comer</b>Roujiamo (pão recheado de carne), macarrão biangbiang e sopa de cordeiro com pão esfarelado.</div>
+        </div>
+        <p class="pics">Mais fotos: <a href="https://commons.wikimedia.org/wiki/Category:Terracotta_Army">Guerreiros de Terracota</a> · <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=Xi%27an+city+wall">Muralha de Xi'an</a></p>
+      </div>
+    </article>
+    <div class="leg"><span class="pill">trem-bala</span><b>Xi'an → Chengdu</b><span>sexta 22/10</span><span class="t">~3h30</span></div>
+
+    <article class="stop" id="chengdu">
+      <div class="st-id"><div class="ord">ESTAÇÃO 3</div><div class="han zh">成都</div><div><div class="py">Chéngdū</div><div class="when">sex 22 – qua 27/10</div><span class="nts">5 noites</span></div></div>
+      <div class="st-b">
+        <h3>Chengdu e o Buda de Leshan</h3>
+        <p class="lead">A base mais longa e a mais lenta: casas de chá, comida de Sichuan e dois passeios de manhã. O fim de semana fica na cidade; pandas e Leshan vão para segunda e terça.</p>
+        <div class="gal">
+          <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Leshan_Giant_Buddha.jpg?width=1280" alt="Buda de Leshan" loading="lazy" onerror="dropPic(this)"><figcaption>Buda de Leshan · <a href="https://commons.wikimedia.org/wiki/File:Leshan_Giant_Buddha.jpg">foto: Bernt Rostad</a></figcaption></figure>
+          <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Chengdu_Sichuan_China_Panda-breeding-and-research-center-02.jpg?width=960" alt="Panda na base de Chengdu" loading="lazy" onerror="dropPic(this)"><figcaption>Panda na base de Chengdu · <a href="https://commons.wikimedia.org/wiki/File:Chengdu_Sichuan_China_Panda-breeding-and-research-center-02.jpg">foto: Uwe Aranas</a></figcaption></figure>
+          <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Leshan_Giant_Buddha_from_above_on_the_South_side..jpg?width=960" alt="O Buda visto de cima" loading="lazy" onerror="dropPic(this)"><figcaption>O Buda visto de cima · <a href="https://commons.wikimedia.org/wiki/File:Leshan_Giant_Buddha_from_above_on_the_South_side..jpg">foto: PieCam</a></figcaption></figure>
+        </div>
+        <ul class="tl">
+          <li><time>sex 22</time><span>Chegada à tarde.</span></li>
+          <li><time>sáb 23</time><span>Parque do Povo e casa de chá. Ruas Kuanzhai. Ópera de Sichuan à noite.</span></li>
+          <li><time>dom 24</time><span>Dia livre. Opção: sistema de irrigação de Dujiangyan, com mais de 2 mil anos.</span></li>
+          <li><time>seg 25</time><span>Base dos pandas logo na abertura: eles ficam ativos nas primeiras horas e dormem depois.</span></li>
+          <li><time>ter 26</time><span>Buda de Leshan, bate-volta (~1h de trem mais traslado). O barco dá a vista de frente sem a escadaria.</span></li>
+          <li><time>qua 27</time><span>Trem-bala para Chongqing.</span></li>
+        </ul>
+        <div class="boxes">
+          <div class="box"><b>Nomes em chinês</b><ul class="names"><li><span class="zh">大熊猫繁育研究基地</span><span>Base dos pandas</span></li><li><span class="zh">乐山大佛</span><span>Buda de Leshan</span></li><li><span class="zh">人民公园</span><span>Parque do Povo</span></li><li><span class="zh">宽窄巷子</span><span>Ruas Kuanzhai</span></li></ul></div>
+          <div class="box"><b>Leshan sem fila</b>O Buda tem 71 m e fica esculpido no paredão do rio. A descida pela escadaria lateral é o que gera horas de fila; o barco evita isso.</div>
+        </div>
+        <p class="pics">Mais fotos: <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=Leshan+Giant+Buddha">Buda de Leshan</a> · <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=Chengdu+Research+Base+of+Giant+Panda+Breeding">Pandas de Chengdu</a></p>
+      </div>
+    </article>
+    <div class="leg"><span class="pill">trem-bala</span><b>Chengdu → Chongqing</b><span>quarta 27/10</span><span class="t">~1h30</span></div>
+
+    <article class="stop" id="chongqing">
+      <div class="st-id"><div class="ord">ESTAÇÃO 4</div><div class="han zh">重庆</div><div><div class="py">Chóngqìng</div><div class="when">qua 27 – sáb 30/10</div><span class="nts">3 noites</span></div></div>
+      <div class="st-b">
+        <h3>Chongqing, a cidade vertical</h3>
+        <p class="lead">Uma megacidade empilhada sobre morros, no encontro de dois rios: prédios com entrada pelo 1º e pelo 20º andar, trem que atravessa um edifício. Os três dias caem todos em dia útil.</p>
+        <div class="gal">
+          <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/202308_Hongya_Cave_at_night_from_Qiansimen_Bridge.jpg?width=1280" alt="Hongyadong à noite" loading="lazy" onerror="dropPic(this)"><figcaption>Hongyadong à noite · <a href="https://commons.wikimedia.org/wiki/File:202308_Hongya_Cave_at_night_from_Qiansimen_Bridge.jpg">foto: Jonashtand</a></figcaption></figure>
+          <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/A_train_of_Chongqing_Rail_Transit_Line_2_coming_through_a_residential_building_at_Liziba_2251.jpg?width=960" alt="O monotrilho atravessando o prédio em Liziba" loading="lazy" onerror="dropPic(this)"><figcaption>O monotrilho atravessando o prédio em Liziba · <a href="https://commons.wikimedia.org/wiki/File:A_train_of_Chongqing_Rail_Transit_Line_2_coming_through_a_residential_building_at_Liziba_2251.jpg">foto: David290</a></figcaption></figure>
+          <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Chongqing_Nightscape.jpg?width=960" alt="A península à noite" loading="lazy" onerror="dropPic(this)"><figcaption>A península à noite · <a href="https://commons.wikimedia.org/wiki/File:Chongqing_Nightscape.jpg">foto: Jay Huang</a></figcaption></figure>
+        </div>
+        <ul class="tl">
+          <li><time>qua 27</time><span>Chegada. Noite em Hongyadong, o conjunto de palafitas iluminado à beira do rio.</span></li>
+          <li><time>qui 28</time><span>Estação Liziba, onde o monotrilho entra no prédio. Teleférico sobre o Yangtzé. Hotpot à noite.</span></li>
+          <li><time>sex 29</time><span>Cidade antiga de Ciqikou e mirantes sobre a península.</span></li>
+          <li><time>sáb 30</time><span>Trem-bala para Zhangjiajie.</span></li>
+        </ul>
+        <div class="boxes">
+          <div class="box"><b>Nomes em chinês</b><ul class="names"><li><span class="zh">洪崖洞</span><span>Hongyadong</span></li><li><span class="zh">李子坝站</span><span>Estação Liziba</span></li><li><span class="zh">长江索道</span><span>Teleférico do Yangtzé</span></li><li><span class="zh">磁器口</span><span>Ciqikou</span></li></ul></div>
+          <div class="box"><b>Ficou de fora</b>O bate-volta ao karst de Wulong ou às esculturas de Dazu não cabe com folga em três noites.</div>
+        </div>
+        <p class="pics">Mais fotos: <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=Hongya+Cave+Chongqing">Hongyadong</a> · <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=Liziba+station">Liziba</a></p>
+      </div>
+    </article>
+    <div class="leg"><span class="pill">trem-bala</span><b>Chongqing → Zhangjiajie</b><span>sábado 30/10</span><span class="t">2h a 2h50</span></div>
+
+    <article class="stop" id="zhangjiajie">
+      <div class="st-id"><div class="ord">ESTAÇÃO 5</div><div class="han zh">张家界</div><div><div class="py">Zhāngjiājiè</div><div class="when">sáb 30/10 – qua 3/11</div><span class="nts">4 noites</span></div></div>
+      <div class="st-b">
+        <h3>Zhangjiajie</h3>
+        <p class="lead">Milhares de pilares de arenito de até 200 m saindo da floresta. É a etapa mais puxada e a que mais depende do tempo: a quarta noite existe para trocar a ordem dos dias se a neblina fechar.</p>
+        <div class="gal">
+          <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/38197-Zhangjiajie_(49047512127).jpg?width=1280" alt="Pilares de arenito de Wulingyuan" loading="lazy" onerror="dropPic(this)"><figcaption>Pilares de arenito de Wulingyuan · <a href="https://commons.wikimedia.org/wiki/File:38197-Zhangjiajie_(49047512127).jpg">foto: xiquinhosilva</a></figcaption></figure>
+          <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Heaven%27s_Door_38171-Zhangjiajie_(49046795773).jpg?width=960" alt="Portão do Céu, Montanha Tianmen" loading="lazy" onerror="dropPic(this)"><figcaption>Portão do Céu, Montanha Tianmen · <a href="https://commons.wikimedia.org/wiki/File:Heaven%27s_Door_38171-Zhangjiajie_(49046795773).jpg">foto no Wikimedia Commons</a></figcaption></figure>
+          <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Wulingyuan,_Zhangjiajie,_Hunan_20230702.jpg?width=960" alt="Wulingyuan" loading="lazy" onerror="dropPic(this)"><figcaption>Wulingyuan · <a href="https://commons.wikimedia.org/wiki/File:Wulingyuan,_Zhangjiajie,_Hunan_20230702.jpg">foto: 颐园居</a></figcaption></figure>
+        </div>
+        <ul class="tl">
+          <li><time>sáb 30</time><span>Chegada à tarde.</span></li>
+          <li><time>dom 31</time><span>Riacho do Chicote Dourado: caminhada plana pelo fundo do vale, entre os pilares.</span></li>
+          <li><time>seg 1</time><span>Mirantes de Yuanjiajie, subindo pelo Elevador Bailong, e Montanha Tianzi de teleférico.</span></li>
+          <li><time>ter 2</time><span>Montanha Tianmen: teleférico de mais de 7 km, passarela de vidro e o arco do Portão do Céu.</span></li>
+          <li><time>qua 3</time><span>Trem direto para Guilin de manhã e traslado a Yangshuo.</span></li>
+        </ul>
+        <div class="boxes">
+          <div class="box"><b>Nomes em chinês</b><ul class="names"><li><span class="zh">武陵源</span><span>Wulingyuan (o parque)</span></li><li><span class="zh">袁家界</span><span>Yuanjiajie</span></li><li><span class="zh">百龙天梯</span><span>Elevador Bailong</span></li><li><span class="zh">金鞭溪</span><span>Riacho do Chicote Dourado</span></li><li><span class="zh">天门山</span><span>Montanha Tianmen</span></li></ul></div>
+          <div class="box"><b>A decidir</b>O parque (Wulingyuan) e a cidade (Tianmen) ficam a cerca de 40 min um do outro. A escolha da base, ou de duas bases, fica para o detalhamento.</div>
+        </div>
+        <p class="pics">Mais fotos: <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=Wulingyuan">Pilares de Wulingyuan</a> · <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=Tianmen+Mountain">Montanha Tianmen</a></p>
+      </div>
+    </article>
+    <div class="leg"><span class="pill">trem</span><b>Zhangjiajie → Guilin, depois Yangshuo</b><span>quarta 3/11</span><span class="t">~7h + 1h30</span></div>
+
+    <article class="stop" id="yangshuo">
+      <div class="st-id"><div class="ord">ESTAÇÃO 6</div><div class="han zh">阳朔</div><div><div class="py">Yángshuò</div><div class="when">qua 3 – sáb 6/11</div><span class="nts">3 noites</span></div></div>
+      <div class="st-b">
+        <h3>Yangshuo</h3>
+        <p class="lead">A paisagem das pinturas chinesas: morros de calcário em forma de cone à beira do rio. É a etapa de menor esforço, logo depois do dia mais longo de trem.</p>
+        <div class="gal">
+          <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Li_River_at_Xingping_1.jpg?width=1280" alt="Rio Li em Xingping, a vista da nota de 20 yuans" loading="lazy" onerror="dropPic(this)"><figcaption>Rio Li em Xingping, a vista da nota de 20 yuans · <a href="https://commons.wikimedia.org/wiki/File:Li_River_at_Xingping_1.jpg">foto no Wikimedia Commons</a></figcaption></figure>
+          <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Yulong.JPG?width=960" alt="Balsas de bambu no rio Yulong" loading="lazy" onerror="dropPic(this)"><figcaption>Balsas de bambu no rio Yulong · <a href="https://commons.wikimedia.org/wiki/File:Yulong.JPG">foto: Qeqertaq</a></figcaption></figure>
+          <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Yangshuo-Li-River-2019-Luka-Peternel.jpg?width=960" alt="Rio Li e os morros de Yangshuo" loading="lazy" onerror="dropPic(this)"><figcaption>Rio Li e os morros de Yangshuo · <a href="https://commons.wikimedia.org/wiki/File:Yangshuo-Li-River-2019-Luka-Peternel.jpg">foto no Wikimedia Commons</a></figcaption></figure>
+        </div>
+        <ul class="tl">
+          <li><time>qua 3</time><span>Chegada à noite.</span></li>
+          <li><time>qui 4</time><span>Rio Li em Xingping, o trecho da vista estampada na nota de 20 yuans.</span></li>
+          <li><time>sex 5</time><span>Rio Yulong em balsa de bambu e bicicleta pelas estradas planas entre os arrozais.</span></li>
+          <li><time>sáb 6</time><span>Trem-bala para Shenzhen.</span></li>
+        </ul>
+        <div class="boxes">
+          <div class="box"><b>Nomes em chinês</b><ul class="names"><li><span class="zh">漓江</span><span>Rio Li</span></li><li><span class="zh">兴坪</span><span>Xingping</span></li><li><span class="zh">遇龙河</span><span>Rio Yulong</span></li><li><span class="zh">西街</span><span>Rua Oeste</span></li></ul></div>
+          <div class="box"><b>Clima</b>Novembro é estação seca na região, com céu mais limpo que na primavera.</div>
+        </div>
+        <p class="pics">Mais fotos: <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=Li+River+Xingping">Rio Li em Xingping</a> · <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=Yulong+River+Yangshuo">Rio Yulong</a></p>
+      </div>
+    </article>
+    <div class="leg"><span class="pill">trem-bala</span><b>Yangshuo → Shenzhen</b><span>sábado 6/11</span><span class="t">~3h</span></div>
+
+    <article class="stop" id="shenzhen">
+      <div class="st-id"><div class="ord">ESTAÇÃO 7</div><div class="han zh">深圳</div><div><div class="py">Shēnzhèn</div><div class="when">sáb 6 – seg 8/11</div><span class="nts">2 noites</span></div></div>
+      <div class="st-b">
+        <h3>Shenzhen</h3>
+        <p class="lead">Vila de pescadores em 1980, mais de 17 milhões de habitantes hoje. O atrativo é a tecnologia funcionando na rua e o maior mercado de eletrônicos do mundo.</p>
+        <div class="gal">
+          <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Shenzhen_Skyline_from_Futian_District5.jpg?width=1280" alt="Skyline de Futian" loading="lazy" onerror="dropPic(this)"><figcaption>Skyline de Futian · <a href="https://commons.wikimedia.org/wiki/File:Shenzhen_Skyline_from_Futian_District5.jpg">foto: Huangdan2060</a></figcaption></figure>
+          <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/%E5%8D%8E%E5%BC%BA%E7%94%B5%E5%AD%90%E4%B8%96%E7%95%8C_1.jpg?width=960" alt="Huaqiang Electronics World, em Huaqiangbei" loading="lazy" onerror="dropPic(this)"><figcaption>Huaqiang Electronics World, em Huaqiangbei · <a href="https://commons.wikimedia.org/wiki/File:%E5%8D%8E%E5%BC%BA%E7%94%B5%E5%AD%90%E4%B8%96%E7%95%8C_1.jpg">foto: Mx.</a></figcaption></figure>
+          <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Shenzhen_skyscrapers_light_show_in_Futian_District.jpg?width=960" alt="Show de luzes em Futian" loading="lazy" onerror="dropPic(this)"><figcaption>Show de luzes em Futian · <a href="https://commons.wikimedia.org/wiki/File:Shenzhen_skyscrapers_light_show_in_Futian_District.jpg">foto: ShenzhenPages</a></figcaption></figure>
+        </div>
+        <ul class="tl">
+          <li><time>sáb 6</time><span>Chegada perto do meio-dia. Tarde em Huaqiangbei. À noite, o skyline de Futian visto do parque Lianhuashan.</span></li>
+          <li><time>dom 7</time><span>Entrega por drone num dos parques, táxi sem motorista, loja da DJI e orla de Nanshan.</span></li>
+          <li><time>seg 8</time><span>Manhã livre. Voo para Xangai no começo da tarde.</span></li>
+        </ul>
+        <div class="boxes">
+          <div class="box"><b>Nomes em chinês</b><ul class="names"><li><span class="zh">华强北</span><span>Huaqiangbei</span></li><li><span class="zh">莲花山公园</span><span>Parque Lianhuashan</span></li><li><span class="zh">深圳湾公园</span><span>Shenzhen Bay Park</span></li><li><span class="zh">人才公园</span><span>Talent Park</span></li></ul></div>
+          <div class="box"><b>Aplicativos</b>Drone e robotáxi dependem de aplicativo e número de telefone chineses. Um passeio guiado de meio dia resolve essa parte.</div>
+        </div>
+        <p class="pics">Mais fotos: <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=Huaqiangbei">Huaqiangbei</a> · <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=Shenzhen+skyline">Skyline de Shenzhen</a></p>
+      </div>
+    </article>
+    <div class="leg"><span class="pill a">voo</span><b>Shenzhen → Xangai</b><span>segunda 8/11</span><span class="t">~2h30</span></div>
+
+    <article class="stop" id="xangai">
+      <div class="st-id"><div class="ord">ESTAÇÃO 8</div><div class="han zh">上海</div><div><div class="py">Shànghǎi</div><div class="when">seg 8 – qui 11/11</div><span class="nts">3 noites</span></div></div>
+      <div class="st-b">
+        <h3>Xangai</h3>
+        <p class="lead">A fachada colonial do Bund de um lado do rio, as torres de Pudong do outro. Dois dias inteiros para a cidade, em dia útil, sem bate-volta.</p>
+        <div class="gal">
+          <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Shanghai_-_Bund_at_Night.jpg?width=1280" alt="Pudong visto do Bund ao anoitecer" loading="lazy" onerror="dropPic(this)"><figcaption>Pudong visto do Bund ao anoitecer · <a href="https://commons.wikimedia.org/wiki/File:Shanghai_-_Bund_at_Night.jpg">foto: Urashimataro</a></figcaption></figure>
+          <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Shanghai_-_Yu_Garden_-_0034.jpg?width=960" alt="Jardim Yu" loading="lazy" onerror="dropPic(this)"><figcaption>Jardim Yu · <a href="https://commons.wikimedia.org/wiki/File:Shanghai_-_Yu_Garden_-_0034.jpg">foto: Stefan Fussan</a></figcaption></figure>
+          <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/2014.11.15.190758_View_Night_Pudong_Bund_Shanghai.jpg?width=960" alt="Pudong à noite" loading="lazy" onerror="dropPic(this)"><figcaption>Pudong à noite · <a href="https://commons.wikimedia.org/wiki/File:2014.11.15.190758_View_Night_Pudong_Bund_Shanghai.jpg">foto: Hermann Luyken</a></figcaption></figure>
+        </div>
+        <ul class="tl">
+          <li><time>seg 8</time><span>Chegada no fim da tarde. Bund à noite, com Pudong iluminada.</span></li>
+          <li><time>ter 9</time><span>Jardim Yu e a cidade antiga de manhã. Pudong e um dos mirantes à tarde.</span></li>
+          <li><time>qua 10</time><span>Concessão Francesa a pé: ruas arborizadas, cafés e casarões.</span></li>
+          <li><time>qui 11</time><span>Trem-bala para Pequim.</span></li>
+        </ul>
+        <div class="boxes">
+          <div class="box"><b>Nomes em chinês</b><ul class="names"><li><span class="zh">外滩</span><span>Bund</span></li><li><span class="zh">陆家嘴</span><span>Lujiazui (Pudong)</span></li><li><span class="zh">豫园</span><span>Jardim Yu</span></li><li><span class="zh">武康路</span><span>Rua Wukang (Concessão Francesa)</span></li></ul></div>
+          <div class="box"><b>Ficou de fora</b>O bate-volta a Hangzhou ou Suzhou saiu para dar a segunda noite a Shenzhen.</div>
+        </div>
+        <p class="pics">Mais fotos: <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=The+Bund+Shanghai">Bund</a> · <a href="https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search=Yu+Garden+Shanghai">Jardim Yu</a></p>
+      </div>
+    </article>
+    <div class="leg"><span class="pill">trem-bala</span><b>Xangai → Pequim</b><span>quinta 11/11</span><span class="t">~4h30</span></div>
+  </div>
+</section>
+
+<style>
+.volta{background:var(--card)}
+.volta .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+.volta .tl{margin-top:16px}
+.volta .tl li{grid-template-columns:118px minmax(0,1fr)}
+@media(max-width:820px){.volta .wrap{grid-template-columns:minmax(0,1fr)}.volta .tl li{grid-template-columns:96px minmax(0,1fr)}}
+</style>
+<section class="volta band" id="volta">
+  <div class="wrap">
+    <div>
+      <h2>A volta: Pequim e Casablanca</h2>
+      <ul class="tl">
+        <li><time>qui 11/11</time><span>Chegada a Pequim de trem, no fim da tarde. Última noite na zona sul ou perto de Daxing.</span></li>
+        <li><time>sex 12/11</time><span>Voo às 13h55. Chegada a Casablanca às 19h10; noite em hotel na cidade.</span></li>
+        <li><time>sáb 13/11</time><span>Manhã na Mesquita Hassan II, à beira do Atlântico. Voo às 15h35; Guarulhos às 22h25.</span></li>
+      </ul>
+    </div>
+    <div>
+      <div class="one gal" style="display:block;max-width:none"><figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sunrise_in_Casablanca_with_Hassan_II_Mosque.jpg?width=1280" alt="Casablanca ao amanhecer, com a Mesquita Hassan II ao fundo" loading="lazy" onerror="dropPic(this)"><figcaption>Casablanca ao amanhecer, com a Mesquita Hassan II ao fundo · <a href="https://commons.wikimedia.org/wiki/File:Sunrise_in_Casablanca_with_Hassan_II_Mosque.jpg">foto no Wikimedia Commons</a></figcaption></figure></div>
+    <div class="boxes" style="align-content:start;max-width:none">
+      <div class="box"><b>Por que a noite extra em Pequim</b>O último trecho interno não faz parte do bilhete internacional. Chegando na véspera, e de trem, um atraso não derruba a volta.</div>
+      <div class="box"><b>Marrocos</b>Passaporte brasileiro entra sem visto para turismo de até 90 dias. Falta confirmar se a mala segue direto até São Paulo.</div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.fim .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+.chk{list-style:none;margin:16px 0 0;padding:0}
+.chk li{position:relative;padding:9px 0 9px 30px;border-bottom:1px dashed var(--line)}
+.chk li::before{content:"";position:absolute;left:2px;top:14px;width:14px;height:14px;border:2px solid var(--blue);border-radius:4px}
+.risk li::before{border-color:var(--seal);border-radius:50%}
+footer{border-top:1px solid var(--line)}
+@media(max-width:820px){.fim .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="fim band" id="pendencias">
+  <div class="wrap">
+    <div>
+      <h2>Antes de fechar</h2>
+      <ul class="chk">
+        <li>Confirmar a compra da passagem.</li>
+        <li>Conferir horários dos trens Zhangjiajie–Guilin e Yangshuo–Shenzhen e do voo Shenzhen–Xangai para as datas.</li>
+        <li>Decidir a base em Zhangjiajie: parque, cidade ou as duas.</li>
+        <li>Decidir se contrata o passeio guiado de tecnologia em Shenzhen.</li>
+        <li>Planejar a noite e a manhã em Casablanca.</li>
+        <li>Detalhar hospedagem e custos.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Pontos fracos conhecidos</h2>
+      <ul class="chk risk">
+        <li>Zhangjiajie depende do clima; a neblina de outono pode esconder os pilares.</li>
+        <li>Há um único trem direto por dia entre Zhangjiajie e Guilin. Sem vaga, a alternativa é conexão em Changsha.</li>
+        <li>Um dos três dias de Zhangjiajie cai em domingo.</li>
+        <li>São oito deslocamentos em 28 noites: ritmo confortável, mas não parado.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<footer class="band">
+  <div class="wrap">
+    <p class="note" style="margin:0;max-width:80ch">As fotos são carregadas do Wikimedia Commons quando a página abre, então é preciso estar conectado à internet. Cada legenda leva à página da foto, com autor e licença. Roteiro montado em 18/12/2026; datas de feriados chineses conferidas no calendário oficial de 2027.</p>
+  </div>
+</footer>
+
+</body>
+</html>
